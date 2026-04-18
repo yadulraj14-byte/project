@@ -135,3 +135,4 @@ print(ab)
 # Remove the last item from a list.
 ab.remove(1)
 print(ab)
+l=[1,2,3]
